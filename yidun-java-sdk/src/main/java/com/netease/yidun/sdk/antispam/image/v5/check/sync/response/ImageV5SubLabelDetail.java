@@ -419,6 +419,11 @@ public class ImageV5SubLabelDetail implements Serializable {
     public static class RuleInfo implements Serializable {
         private static final long serialVersionUID = -9114963157829445482L;
         private String name;
+        /**
+         * 规则 ID。V5.3 及以上版本仅在规则 ID 为有效正整数时返回，否则省略；
+         * 调用方应处理 null。
+         */
+        private Long ruleId;
 
         public String getName() {
             return name;
@@ -426,6 +431,14 @@ public class ImageV5SubLabelDetail implements Serializable {
 
         public void setName(String name) {
             this.name = name;
+        }
+
+        public Long getRuleId() {
+            return ruleId;
+        }
+
+        public void setRuleId(Long ruleId) {
+            this.ruleId = ruleId;
         }
     }
 
