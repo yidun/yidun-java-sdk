@@ -220,6 +220,9 @@ public class LiveVideoSolutionCallbackV3Result implements BaseResponse {
     @Builder
     public static class VideoEvidence implements BaseResponse {
         private Integer suggestion;
+        private Integer label;
+        private String secondLabel;
+        private String thirdLabel;
         private int type;
         private String url;
         private long beginTime;
@@ -229,9 +232,17 @@ public class LiveVideoSolutionCallbackV3Result implements BaseResponse {
         private String pictureId;
         private Integer speakerRiskScore;
         /**
+         * 建议风险等级
+         */
+        private Integer suggestionRiskLevel;
+        /**
          * 专项信息
          */
         private String publicOpinionInfo;
+        /**
+         * 风险描述
+         */
+        private String riskDescription;
     }
 
     @Data
